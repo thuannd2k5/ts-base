@@ -31,11 +31,15 @@ user1.sayHi();
 interface IPeople {
     name: string
 }
+interface IPeople {
+    age: number
+}
 interface IEmployee extends IPeople {
     salary: number
 }
 
 const employee: IEmployee = {
     name: "employee",
+    age: 20,
     salary: 30,
 }

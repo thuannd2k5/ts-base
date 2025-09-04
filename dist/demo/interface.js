@@ -17,5 +17,6 @@ const user1 = {
 user1.sayHi();
 const employee = {
     name: "employee",
+    age: 20,
     salary: 30,
 };
